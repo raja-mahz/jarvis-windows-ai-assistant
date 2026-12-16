@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Build files
+build/
+dist/
+*.spec.bak
+
+# AI models
+models/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Personal settings
+settings.json

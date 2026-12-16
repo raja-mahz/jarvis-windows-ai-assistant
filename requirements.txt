@@ -1,0 +1,10 @@
+PySide6
+requests
+pyttsx3
+pywin32
+numpy
+sounddevice
+faster-whisper
+psutil
+yt-dlp
+Pillow
