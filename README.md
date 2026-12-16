@@ -1,30 +1,45 @@
-# JARVIS – Windows AI Voice Assistant
+# JARVIS — Windows AI Voice Assistant
 
-A desktop AI assistant for Windows, powered by Ollama and Qwen 2.5. JARVIS combines conversational AI, voice recognition, text-to-speech, and system controls in a modern PySide6 interface.
+<p align="center">
+  <strong>Your Personal AI Assistant for Windows</strong>
+</p>
+
+<p align="center">
+  Built with Python, PySide6, Ollama and local AI.
+</p>
+
+---
+
+## Overview
+
+JARVIS is a Windows desktop AI voice assistant designed to bring conversational AI and useful computer controls together in one modern interface.
+
+Powered by Ollama and Qwen 2.5 (3B), it supports local AI conversations, voice interaction, system monitoring and desktop utilities.
 
 ## Features
 
-- **AI Conversations:** Chat locally using Ollama and Qwen 2.5 (3B).
-- **Voice Input:** Speak naturally using Faster Whisper.
-- **Voice Output:** Hear responses using offline text-to-speech.
-- **Desktop Interface:** Modern PySide6 interface with an animated reactor.
-- **System Monitoring:** View CPU, RAM, and battery information.
-- **Voice Customization:** Adjust voice, speed, and volume.
+- **Local AI:** Conversational AI powered by Ollama.
+- **Voice Recognition:** Speech input using Faster Whisper.
+- **Voice Responses:** Offline text-to-speech.
+- **Modern Interface:** PySide6 desktop interface with an animated reactor.
+- **System Monitoring:** CPU, RAM and battery information.
+- **Voice Settings:** Customize voice, speed and volume.
 - **Quick Actions:** Open applications and websites.
-- **Media Controls:** Control media playback and volume.
+- **Media Controls:** Manage playback and volume.
 - **YouTube Integration:** Search and play YouTube content.
 
 ## Technology Stack
 
-- Python
-- PySide6
-- Ollama
-- Qwen 2.5 (3B)
-- Faster Whisper
-- pyttsx3
-- SoundDevice
-- Requests
-- Pillow
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| PySide6 | Desktop interface |
+| Ollama | Local AI runtime |
+| Qwen 2.5 (3B) | Language model |
+| Faster Whisper | Speech recognition |
+| pyttsx3 | Text-to-speech |
+| psutil | System monitoring |
+| SoundDevice | Audio input |
 
 ## Requirements
 
@@ -32,43 +47,49 @@ A desktop AI assistant for Windows, powered by Ollama and Qwen 2.5. JARVIS combi
 - Python 3.10 or newer
 - Ollama installed
 - Microphone for voice input
-- Internet connection for initial package and speech-model downloads
+- Internet connection for initial downloads
 
 ## Installation
 
 ### 1. Clone the repository
 
-```bash
+```powershell
 git clone https://github.com/raja-mahz/jarvis-windows-ai-assistant.git
 cd jarvis-windows-ai-assistant
 ```
 
 ### 2. Create a virtual environment
 
-```bash
+```powershell
 python -m venv venv
-venv\Scripts\activate
 ```
 
-### 3. Install dependencies
+### 3. Activate the environment
 
-```bash
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### 4. Install dependencies
+
+```powershell
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 4. Install and configure Ollama
+### 5. Configure Ollama
 
-Install Ollama, then download the model:
+Install Ollama and download the required model:
 
-```bash
+```powershell
 ollama pull qwen2.5:3b
 ```
 
 Make sure Ollama is running.
 
-### 5. Run JARVIS
+### 6. Launch JARVIS
 
-```bash
+```powershell
 python main.py
 ```
 
@@ -92,11 +113,12 @@ jarvis-windows-ai-assistant/
 │   ├── voice_panel.py
 │   └── widgets.py
 │
+├── tests/
 ├── main.py
 ├── make_icon.py
 ├── Jarvis.spec
+├── build.ps1
 ├── requirements.txt
-├── .gitignore
 └── README.md
 ```
 
@@ -104,15 +126,27 @@ jarvis-windows-ai-assistant/
 
 JARVIS uses Qwen 2.5 (3B) through Ollama for local AI conversations.
 
-The Faster Whisper speech-recognition model is downloaded separately when required.
+Faster Whisper handles speech recognition, with its speech model downloaded separately when required.
 
-## Future Improvements
+## Building for Windows
 
-- More system integrations
-- Improved conversational memory
-- Additional voice options
-- Enhanced desktop automation
-- More customization features
+A PyInstaller build script is included.
+
+To build:
+
+```powershell
+.\build.ps1
+```
+
+The generated application is placed in the `dist` directory.
+
+## Roadmap
+
+- [ ] Improve conversational memory
+- [ ] Expand system integrations
+- [ ] Add more voice customization
+- [ ] Improve desktop automation
+- [ ] Further interface enhancements
 
 ## Author
 
@@ -123,3 +157,9 @@ GitHub: https://github.com/raja-mahz
 ## License
 
 License information will be added after selecting an appropriate open-source license.
+
+---
+
+<p align="center">
+  Made with Python and curiosity.
+</p>
